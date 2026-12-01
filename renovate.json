@@ -12,6 +12,18 @@
       "registryUrls": [
         "https://packages.redhat.com/lightwell/public-lightwell-demo/java/remediated/"
       ]
+    },
+    {
+      "description": "Automerge routine updates to the UBI OpenJDK build and runtime images",
+      "matchManagers": ["dockerfile"],
+      "matchDatasources": ["docker"],
+      "matchFileNames": ["Containerfile"],
+      "matchPackageNames": [
+        "registry.access.redhat.com/ubi9/openjdk-17",
+        "registry.access.redhat.com/ubi9/openjdk-17-runtime"
+      ],
+      "matchUpdateTypes": ["minor", "patch", "digest", "pinDigest"],
+      "automerge": true
     }
   ]
 }
