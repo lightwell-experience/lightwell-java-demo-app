@@ -9,6 +9,7 @@
       "description": "Use the public Lightwell demo repository (no auth required) instead of the default Lightwell registry",
       "matchManagers": ["custom.regex"],
       "matchDatasources": ["maven"],
+      "prHourlyLimit": 0,
       "registryUrls": [
         "https://packages.redhat.com/lightwell/public-lightwell-demo/java/remediated/"
       ]
